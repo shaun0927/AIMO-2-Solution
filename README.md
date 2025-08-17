@@ -8,7 +8,6 @@ AI Mathematical Olympiad (AIMO) Progress Prize 2는 수학 올림피아드 수�
 - **대회 기간**: 2024년 10월 18일 ~ 2025년 4월 2일
 - **목표**: LaTeX 형식으로 작성된 복잡한 수학 문제를 해결하는 AI 모델 개발
 - **평가 지표**: 정답 일치율 (Exact Match Accuracy)
-- **상금**: $10M 펀드 중 일부
 
 ### 주요 특징
 - 110개의 수학 문제 (대수, 조합론, 기하학, 정수론)
@@ -21,7 +20,7 @@ AI Mathematical Olympiad (AIMO) Progress Prize 2는 수학 올림피아드 수�
 
 ### 핵심 방법론: rStar-Math 알고리즘 변형
 
-본 솔루션은 Microsoft의 [rStar](https://github.com/microsoft/rStar) 논문과 구현을 기반으로, 수학 문제 해결에 특화된 변형을 적용했습니다.
+Microsoft의 [rStar](https://github.com/microsoft/rStar) 논문과 구현을 기반으로, 수학 문제 해결에 특화된 변형을 적용했습니다.
 
 #### 1. **모델 아키텍처**
 - **Base Model**: DeepSeek-R1 Distilled Qwen-7B (AWQ 양자화)
@@ -152,10 +151,4 @@ python src/inference.py --input_file problems.csv --output_file solutions.csv
 ### 라이선스
 MIT License
 
-### 연락처
-- GitHub: [@shaun0927](https://github.com/shaun0927)
-- Email: [your-email@example.com]
-
 ---
-
-**Note**: 이 솔루션은 AIMO Progress Prize 2 대회를 위해 개발되었으며, 수학적 추론 능력 향상을 위한 연구 목적으로 공개됩니다.
